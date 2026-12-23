@@ -19,6 +19,12 @@ bin/
 .DS_Store
 Thumbs.db
 
+# Claude Code : réglages personnels (le CLAUDE.md, lui, est commité)
+.claude/settings.local.json
+
+# Brouillon de message de commit
+message.txt
+
 # Logs et rapports de crash
 *.log
 hs_err_pid*
