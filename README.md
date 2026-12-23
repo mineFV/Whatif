@@ -34,3 +34,7 @@ Pour lancer un client de test :
 ## Configuration
 
 Les réglages sont enregistrés dans `config/whatif.json` de l'instance Minecraft.
+
+## Licence
+
+WhatIf est distribué sous licence [MIT](LICENSE).
