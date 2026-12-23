@@ -11,7 +11,7 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 /**
- * Dark Screen. Même idée que DarkMode de NoammAddons, mais en 26.2 le HUD est dans la classe Hud
+ * Dark Screen. Même idée que DarkMode de NoammAddons, mais depuis 26.2 le HUD est dans la classe Hud
  * (et non plus Gui) : Hud.extractRenderState(GuiGraphicsExtractor, DeltaTracker).
  *
  * - voile dessiné AVANT le HUD  -> le monde est assombri, le HUD reste net

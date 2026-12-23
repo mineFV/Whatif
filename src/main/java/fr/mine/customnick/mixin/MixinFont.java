@@ -12,7 +12,7 @@ import org.spongepowered.asm.mixin.injection.ModifyVariable;
  * et le calcul de largeur, pour que l'affichage et la mise en page restent cohérents.
  *
  * Les descripteurs ci-dessous viennent de NoammAddons (Minecraft 26.1.2).
- * Si le jeu refuse de démarrer sur 26.2 avec une erreur Mixin, c'est ici qu'il faut ajuster.
+ * Si le jeu refuse de démarrer avec une erreur Mixin, c'est ici qu'il faut ajuster.
  */
 @Mixin(Font.class)
 public class MixinFont {
